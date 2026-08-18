@@ -4,6 +4,7 @@ import { ValueCard } from "@/components/ui/ValueCard";
 import { ScanValueCard } from "@/components/ui/ScanValueCard";
 import { Sparkline } from "@/components/ui/Sparkline";
 import { LinkButton } from "@/components/ui/Button";
+import { LogoMark } from "@/components/ui/LogoMark";
 import { ContactForm } from "@/components/ContactForm";
 
 const services = [
@@ -65,6 +66,7 @@ export default function Home() {
         <section className="pt-40 pb-24 px-6">
           <div className="mx-auto max-w-6xl grid md:grid-cols-2 gap-16 items-center">
             <div className="min-w-0">
+              <LogoMark className="w-40 md:w-48 mb-8" />
               <p className="label-heading text-steel text-sm mb-4">Sainte-Thérèse, QC</p>
               <h1 className="label-heading text-5xl md:text-6xl leading-[0.95]">
                 La performance
