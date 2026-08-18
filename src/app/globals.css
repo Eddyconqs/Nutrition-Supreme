@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+:root {
+  --ink: #0a0a0a;
+  --bone: #f5f4ef;
+  --graphite: #18181a;
+  --steel: #9a9a90;
+  --steel-dim: #5c5c56;
+}
+
+@theme inline {
+  --color-ink: var(--ink);
+  --color-bone: var(--bone);
+  --color-graphite: var(--graphite);
+  --color-steel: var(--steel);
+  --color-steel-dim: var(--steel-dim);
+  --font-heading: var(--font-oswald);
+  --font-sans: var(--font-inter);
+  --font-mono: var(--font-plex-mono);
+}
+
+body {
+  background: var(--ink);
+  color: var(--bone);
+  font-family: var(--font-sans);
+}
+
+.label-heading {
+  font-family: var(--font-heading);
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+
+.data-mono {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
