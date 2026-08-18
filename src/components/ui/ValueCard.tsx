@@ -9,7 +9,7 @@ export type ValueRow = {
 
 type ValueCardProps = {
   title: string;
-  subtitle?: string;
+  subtitle?: ReactNode;
   rows: ValueRow[];
   footnote?: string;
   className?: string;
@@ -17,7 +17,7 @@ type ValueCardProps = {
 
 export function ValueCard({ title, subtitle, rows, footnote, className = "" }: ValueCardProps) {
   return (
-    <div className={`border-2 border-ink bg-bone text-ink ${className}`}>
+    <div className={`min-w-0 w-full border-2 border-ink bg-bone text-ink ${className}`}>
       <div className="border-b-4 border-ink px-4 pt-3 pb-2">
         <h3 className="label-heading text-xl leading-none">{title}</h3>
         {subtitle ? (

@@ -13,7 +13,7 @@ export function ContactForm() {
 
   if (state.status === "success") {
     return (
-      <div className="border-2 border-bone bg-graphite px-6 py-8">
+      <div className="min-w-0 w-full border-2 border-bone bg-graphite px-6 py-8">
         <p className="label-heading text-lg">Message envoyé</p>
         <p className="text-steel mt-2">Merci — un membre de l&apos;équipe vous répondra sous peu.</p>
       </div>
@@ -21,15 +21,15 @@ export function ContactForm() {
   }
 
   return (
-    <form action={formAction} className="space-y-5">
+    <form action={formAction} className="min-w-0 w-full space-y-5">
       <div className="grid sm:grid-cols-2 gap-5">
-        <div>
+        <div className="min-w-0">
           <label htmlFor="name" className="label-heading text-xs text-steel">
             Nom *
           </label>
           <input id="name" name="name" type="text" required className={inputClass} />
         </div>
-        <div>
+        <div className="min-w-0">
           <label htmlFor="phone" className="label-heading text-xs text-steel">
             Téléphone
           </label>
