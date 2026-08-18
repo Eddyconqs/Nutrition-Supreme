@@ -66,7 +66,7 @@ export default function Home() {
         <section className="pt-40 pb-24 px-6">
           <div className="mx-auto max-w-6xl grid md:grid-cols-2 gap-16 items-center">
             <div className="min-w-0">
-              <LogoMark className="w-40 md:w-48 mb-8" />
+              <LogoMark variant="full" shine priority className="w-40 md:w-48 mb-8" />
               <p className="label-heading text-steel text-sm mb-4">Sainte-Thérèse, QC</p>
               <h1 className="label-heading text-5xl md:text-6xl leading-[0.95]">
                 La performance

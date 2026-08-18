@@ -1,10 +1,12 @@
+import { LogoMark } from "@/components/ui/LogoMark";
+
 export function Footer() {
   return (
     <footer className="border-t border-steel-dim/60 bg-ink">
       <div className="mx-auto max-w-6xl px-6 py-12 grid gap-8 md:grid-cols-3">
         <div>
-          <p className="label-heading text-lg">Nutrition Suprême</p>
-          <p className="text-steel text-sm mt-2 max-w-xs">
+          <LogoMark variant="mark" className="w-32 mb-3" />
+          <p className="text-steel text-sm max-w-xs">
             Suppléments sportifs et naturels, coaching et suivi personnalisé à Sainte-Thérèse.
           </p>
         </div>
